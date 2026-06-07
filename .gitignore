@@ -1,0 +1,8 @@
+# personal assignment content (never commit student work / inputs / outputs)
+NewAssignments/
+DoneAssignments/
+
+# os
+.DS_Store
+Thumbs.db
+*.log
