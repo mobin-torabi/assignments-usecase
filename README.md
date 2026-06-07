@@ -27,19 +27,22 @@ To finish, press `Ctrl+C` or type `/exit`.
 
 ## The rules (rubric)
 
-How assignments get done is defined by the **`do-assignments`** skill at:
+How assignments get done is defined by the **`do-assignments`** skill, shipped with
+this project at:
 
 ```
-C:\Users\Asus\.claude\skills\do-assignments\SKILL.md
+.claude/skills/do-assignments/SKILL.md
 ```
 
-It lives there (not in this folder) so you can also just say **"check the folder"** in
-any Claude Code session, not only via the launcher.
+The skill is generic. **On first run it asks you a few questions** (your name,
+folders, default language/format, voice, naming) and saves your answers to a local
+`profile.local.md` next to the skill. That file is **git-ignored** — your personal
+settings never get committed or shared.
 
 ### Adding or changing a rule
 
-Tell Claude, e.g. *"add a rule: always include references"* — it will update the
-**Rubric** section of the skill file and confirm. You don't edit anything by hand.
+Tell Claude, e.g. *"add a rule: always include references"* — it updates your local
+`profile.local.md` and confirms. You don't edit anything by hand.
 
 ## Without the launcher
 

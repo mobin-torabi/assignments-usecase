@@ -2,6 +2,10 @@
 NewAssignments/
 DoneAssignments/
 
+# personal skill profile (identity + learned rubric) — NEVER commit
+profile.local.md
+**/profile.local.md
+
 # os
 .DS_Store
 Thumbs.db

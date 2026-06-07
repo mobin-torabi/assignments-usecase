@@ -1,6 +1,6 @@
 @echo off
 title Assignments Use-Case - Claude Code
-cd /d "D:\Mobin\Automation Programs\Assignments-usecase"
+cd /d "%~dp0"
 
 where claude >nul 2>nul
 if errorlevel 1 (
